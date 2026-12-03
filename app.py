@@ -1,4 +1,4 @@
-
+import os
 from flask import Flask, request, jsonify
 from flask_cors import CORS
 import sqlite3
@@ -218,12 +218,11 @@ def delete_student(student_id):
     }), 200
 
 
-# Initialize database and start server
 if __name__ == "__main__":
     initialize_database()
 
     app.run(
         host="0.0.0.0",
-        port=5000,
-        debug=True
+        port=int(os.environ.get("PORT", 5000)),
+        debug=False
     )
