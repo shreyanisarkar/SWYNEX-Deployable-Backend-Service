@@ -1,0 +1,15 @@
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.env
+
+# Database file
+students.db
+
+# Testing and editor files
+.pytest_cache/
+.vscode/
